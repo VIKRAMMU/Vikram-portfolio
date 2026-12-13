@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0c">
+  <meta name="description" content="Vikram Murugan — Formulation & Product Development Chemist specialising in PU, epoxy, silicone and thermal materials.">
+  <title>Vikram Murugan | The Formulation Series</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090a0c;--panel:#121519;--muted:#9ca3ad;--text:#f4f5f6;--red:#e23a45;--line:#272b31;--max:1180px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none} button{font:inherit}
+    .nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:18px max(5vw,24px);background:linear-gradient(180deg,rgba(5,6,8,.96),rgba(5,6,8,.55),transparent);backdrop-filter:blur(8px)}
+    .brand{font:700 17px "Space Grotesk";letter-spacing:.14em}.brand span{color:var(--red)}
+    .navlinks{display:flex;gap:24px;color:#d5d7da;font-size:13px}.navlinks a:hover{color:#fff}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 12px}
+    .hero{min-height:760px;height:100svh;max-height:980px;position:relative;display:flex;align-items:center;overflow:hidden;background:#090a0c}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090a0c 0%,rgba(9,10,12,.96) 32%,rgba(9,10,12,.48) 65%,rgba(9,10,12,.25)),linear-gradient(0deg,#090a0c 0%,transparent 45%)}
+    .hero-photo{position:absolute;right:5%;bottom:-3%;height:91%;width:min(53%,690px);object-fit:cover;object-position:center 18%;border-radius:48% 48% 10px 10px;filter:saturate(.82) contrast(1.04);opacity:.84;mask-image:linear-gradient(to bottom,#000 75%,transparent 100%)}
+    .hero-content{position:relative;z-index:2;width:min(var(--max),90%);margin:70px auto 0}
+    .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#f0787f;font-weight:700}
+    h1{font:700 clamp(56px,9vw,112px)/.92 "Space Grotesk";letter-spacing:-.07em;margin:24px 0 14px;max-width:800px}
+    h1 span{color:var(--red)} .subtitle{font:500 clamp(16px,2vw,21px) "Space Grotesk";color:#e4e6e8;max-width:620px}
+    .hero-copy{color:#b9bec5;max-width:560px;line-height:1.75;font-size:15px;margin:22px 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:13px 20px;border-radius:5px;font-weight:700;font-size:13px;letter-spacing:.03em;border:1px solid #555;background:transparent;display:inline-flex;align-items:center;gap:9px}
+    .btn.primary{background:var(--red);border-color:var(--red);color:white}.btn:hover{transform:translateY(-2px);transition:.2s}
+    .scrollhint{position:absolute;bottom:34px;left:5%;font-size:10px;letter-spacing:.22em;color:#8c929a}
+    .wrap{width:min(var(--max),90%);margin:auto}.section{padding:100px 0;border-top:1px solid rgba(255,255,255,.055)}
+    .section-kicker{color:#f0787f;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700}
+    h2{font:600 clamp(32px,5vw,54px)/1.05 "Space Grotesk";letter-spacing:-.045em;margin:12px 0 18px}
+    .lead{color:#aeb4bc;line-height:1.8;max-width:760px;font-size:16px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:42px}
+    .stat{padding:23px;background:linear-gradient(145deg,#171b20,#0e1013);border:1px solid var(--line);border-radius:8px}
+    .stat strong{display:block;font:700 clamp(26px,3vw,38px) "Space Grotesk";color:white}.stat span{display:block;color:#9da4ad;font-size:12px;margin-top:7px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+    .card{background:linear-gradient(145deg,#171b20,#101215);border:1px solid var(--line);border-radius:9px;padding:24px;min-height:210px;position:relative;overflow:hidden}
+    .card:after{content:"";position:absolute;width:130px;height:130px;right:-55px;top:-55px;border:1px solid rgba(226,58,69,.23);border-radius:50%;box-shadow:0 0 0 18px rgba(226,58,69,.035),0 0 0 38px rgba(226,58,69,.025)}
+    .card .num{color:var(--red);font:600 12px "Space Grotesk";letter-spacing:.14em}
+    .card h3{font:600 22px "Space Grotesk";margin:18px 0 10px}.card p{font-size:13px;color:#aeb4bc;line-height:1.7;margin:0}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{border:1px solid #353b43;border-radius:3px;padding:6px 9px;color:#c5c9ce;font-size:11px}
+    .timeline{margin-top:36px;border-left:1px solid #42474f;padding-left:28px}
+    .job{position:relative;padding:0 0 34px}.job:before{content:"";position:absolute;left:-34px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px rgba(226,58,69,.13)}
+    .job-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.job h3{font:600 21px "Space Grotesk";margin:0 0 6px}.job .company{color:#d7dade;font-size:14px}.job time{font-size:12px;color:#f0787f}
+    .job ul{padding-left:18px;color:#aeb4bc;line-height:1.8;font-size:13px;max-width:900px}
+    .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+    .skillbox{background:#111418;border:1px solid var(--line);border-radius:8px;padding:22px}.skillbox h3{font:600 17px "Space Grotesk";margin:0 0 14px}.skillbox p{color:#b7bdc5;line-height:1.9;font-size:13px;margin:0}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+    .edu{padding:22px;border:1px solid var(--line);border-radius:8px;background:#111418}.edu strong{font:600 18px "Space Grotesk"}.edu p{color:#aeb4bc;font-size:13px;line-height:1.7}
+    .contact{background:linear-gradient(120deg,#1a0d10,#101216 65%);border:1px solid #42242a;border-radius:12px;padding:clamp(28px,5vw,58px);margin:30px 0 80px}
+    .contact p{color:#bdc1c7;line-height:1.8}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+    footer{border-top:1px solid var(--line);padding:25px 5%;color:#747c86;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:60px;right:20px;background:#111519;border:1px solid var(--line);padding:18px;border-radius:8px;flex-direction:column;gap:16px}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:760px}.hero-photo{height:63%;width:75%;right:-8%;bottom:0;opacity:.42}.hero:before{background:linear-gradient(90deg,rgba(9,10,12,.96),rgba(9,10,12,.68)),linear-gradient(0deg,#090a0c 0%,transparent 70%)}.hero-content{margin-top:40px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr}.skill-groups{grid-template-columns:1fr}}
+    @media(max-width:520px){.section{padding:72px 0}.grid,.education{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:17px}.hero-copy{font-size:14px}.hero{min-height:700px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#top">VIKRAM<span>.</span></a>
+    <div class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#journey">Journey</a><a href="#expertise">Expertise</a><a href="#potting">Potting</a><a href="#capability">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <button class="menu" id="menu" aria-label="Toggle navigation">Menu</button>
+  </nav>
+
+  <header class="hero" id="top">
+    <img class="hero-photo" src="assets/vikram-profile.jpg" alt="Portrait of Vikram Murugan">
+    <div class="hero-content">
+      <div class="eyebrow">A Formulation & Materials R&D Portfolio</div>
+      <h1>VIKRAM<br><span>THE SERIES</span></h1>
+      <div class="subtitle">FORMULATION CHEMIST · PRODUCT DEVELOPMENT · THERMAL MATERIALS</div>
+      <p class="hero-copy">Developing polyurethane, epoxy and silicone systems for potting, thermal interface and electrical insulation applications — from formulation trials through material validation.</p>
+      <div class="actions">
+        <a class="btn primary" href="#expertise">Explore my work <span>↘</span></a>
+        <a class="btn" href="assets/Vikram_Murugan_Resume.pdf" target="_blank" rel="noopener">View resume ↗</a>
+      </div>
+    </div>
+    <div class="scrollhint">SCROLL TO EXPLORE &nbsp; ↓</div>
+  </header>
+
+  <main>
+    <section class="section" id="about"><div class="wrap reveal">
+      <div class="section-kicker">01 / The professional</div><h2>Materials. Formulation.<br>Performance.</h2>
+      <p class="lead">I am a formulation and product development chemist with 2+ years of experience across R&D and quality control. My work focuses on polymer systems for potting, thermal management, adhesives, sealants and electrical insulation. I combine hands-on formulation with material characterisation, structured experimentation and root-cause analysis.</p>
+      <div class="stats">
+        <div class="stat"><strong>2+ yrs</strong><span>R&D and QC experience</span></div>
+        <div class="stat"><strong>1,500+</strong><span>ASTM / ISO / UL tests</span></div>
+        <div class="stat"><strong>&gt;1.5</strong><span>W/mK thermal conductivity achieved</span></div>
+        <div class="stat"><strong>30%</strong><span>Fewer formulation iterations</span></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="journey"><div class="wrap reveal">
+      <div class="section-kicker">02 / Career timeline</div><h2>My journey so far.</h2>
+      <div class="timeline">
+        <article class="job"><div class="job-head"><div><h3>Junior Formulation Specialist — R&D and QC</h3><div class="company">Sagar Thermal Materials Pvt. Ltd. · Hyderabad</div></div><time>Jun 2025 – Present</time></div>
+          <ul><li>Develop PU, epoxy and silicone formulations for potting and thermal applications, tuning viscosity, gel time, cure profile, hardness, electrical insulation and thermal conductivity.</li><li>Take formulations from lab scale through validation and pilot-scale support for customer projects.</li><li>Operate DSC, UTM, TCM-HF thermal conductivity, rheometer, AC breakdown voltage, hardness, density and adhesion test systems.</li><li>Investigate curing defects, moisture-related issues, mechanical failures, thermal deviations and electrical breakdowns using 5-Why / RCA.</li><li>Prepare PFMEA, Control Plans, CAPA/deviation reports, SOPs and IATF 16949-aligned technical records.</li></ul>
+        </article>
+        <article class="job"><div class="job-head"><div><h3>Raw Material QC Chemist</h3><div class="company">CUMI Abrasives</div></div><time>Apr 2025 – Jun 2025</time></div>
+          <ul><li>Evaluated incoming raw materials for particle size distribution, bulk density, sulfur, dust value, melt index and moisture.</li><li>Verified resin viscosity and pH before production release; maintained lot traceability records.</li></ul>
+        </article>
+        <article class="job"><div class="job-head"><div><h3>Junior Chemist — Polymer, Rubber & Material Testing</h3><div class="company">Maeon Laboratories LLP</div></div><time>Jun 2024 – Apr 2025</time></div>
+          <ul><li>Executed 1,000+ ASTM / ISO / UL tests on polymers, rubbers, plastics, foams, adhesives, coatings and potting materials.</li><li>Performed FTIR identification, rubber-compound analysis, flammability testing and UTM mechanical tests.</li><li>Tested absorption, density, viscosity, hardness, moisture, UV-Vis response and chemical resistance; prepared audit-ready reports.</li></ul>
+        </article>
+      </div>
+    </div></section>
+
+    <section class="section" id="expertise"><div class="wrap reveal">
+      <div class="section-kicker">03 / Technical capabilities</div><h2>Where chemistry meets application.</h2>
+      <p class="lead">A practical toolkit spanning polymer formulation, thermal and electrical characterisation, mechanical testing and quality systems.</p>
+      <div class="grid">
+        <article class="card"><div class="num">01 / FORMULATION</div><h3>Polymer Systems</h3><p>Polyurethane, epoxy and silicone potting systems; thermal interface materials; adhesives and sealants.</p><div class="tags"><span class="tag">PU</span><span class="tag">Epoxy</span><span class="tag">Silicone</span><span class="tag">TIM</span></div></article>
+        <article class="card"><div class="num">02 / CHARACTERISATION</div><h3>Thermal & Chemical</h3><p>Thermal transitions, polymer identification, thermal conductivity and material behaviour assessment.</p><div class="tags"><span class="tag">DSC</span><span class="tag">FTIR</span><span class="tag">TCM-HF</span><span class="tag">Rheology</span></div></article>
+        <article class="card"><div class="num">03 / PERFORMANCE</div><h3>Mechanical & Electrical</h3><p>Mechanical integrity, hardness, adhesion and dielectric performance evaluation.</p><div class="tags"><span class="tag">UTM</span><span class="tag">AC BDV</span><span class="tag">Shore A/D/C</span><span class="tag">Adhesion</span></div></article>
+        <article class="card"><div class="num">04 / COMPLIANCE</div><h3>Standards & Testing</h3><p>Material qualification and testing aligned with recognised ASTM, ISO and UL methods.</p><div class="tags"><span class="tag">UL-94</span><span class="tag">FMVSS 302</span><span class="tag">ASTM</span><span class="tag">ISO</span></div></article>
+        <article class="card"><div class="num">05 / QUALITY</div><h3>Quality Systems</h3><p>Documentation and process controls supporting automotive quality and audit readiness.</p><div class="tags"><span class="tag">IATF 16949</span><span class="tag">PFMEA</span><span class="tag">CAPA</span><span class="tag">Control Plans</span></div></article>
+        <article class="card"><div class="num">06 / PROBLEM SOLVING</div><h3>Failure Analysis</h3><p>Structured investigation of cure defects, moisture issues, thermal deviations and mechanical/electrical failures.</p><div class="tags"><span class="tag">5-Why</span><span class="tag">RCA</span><span class="tag">SOP</span><span class="tag">QMS</span></div></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="results"><div class="wrap reveal">
+      <div class="section-kicker">04 / Selected outcomes</div><h2>Measured improvements.</h2>
+      <div class="grid">
+        <article class="card"><div class="num">PROCESS OPTIMISATION</div><h3>25% shorter cure cycle</h3><p>Achieved through formulation and process optimisation.</p></article>
+        <article class="card"><div class="num">EXPERIMENTAL DESIGN</div><h3>30% fewer iterations</h3><p>Reduced formulation iterations through structured experimental screening.</p></article>
+        <article class="card"><div class="num">THERMAL PERFORMANCE</div><h3>Above 1.5 W/mK</h3><p>Thermal conductivity achieved in thermal interface material formulation work.</p></article>
+      </div>
+    </div></section>
+
+
+    <section class="section" id="potting"><div class="wrap reveal">
+      <div class="section-kicker">04 / Potting & encapsulation engineering</div>
+      <h2>Designing against real-world failure modes.</h2>
+      <p class="lead">Potting performance is more than a bulk thermal-conductivity value. A robust encapsulant must manage heat transfer, electrical insulation, thermo-mechanical stress, moisture exposure and process defects — then prove performance in a validated part.</p>
+      <div class="grid">
+        <article class="card"><div class="num">THERMAL MANAGEMENT</div><h3>Heat transfer & hot spots</h3><p>Balance filler loading, particle packing, dispersion and rheology to improve thermal pathways while retaining processability. Validate thermal conductivity and, where available, system-level temperature reduction.</p><div class="tags"><span class="tag">Al₂O₃</span><span class="tag">BN</span><span class="tag">AlN</span><span class="tag">ZnO</span></div></article>
+        <article class="card"><div class="num">ELECTRICAL INSULATION</div><h3>Dielectric reliability</h3><p>Optimise thermal and electrical performance together; assess breakdown strength, volume resistivity, dielectric constant and dissipation factor rather than treating conductivity as the only target.</p><div class="tags"><span class="tag">AC BDV</span><span class="tag">ASTM D149</span><span class="tag">ASTM D257</span><span class="tag">ASTM D150</span></div></article>
+        <article class="card"><div class="num">THERMO-MECHANICAL</div><h3>CTE mismatch & cracking</h3><p>Understand CTE, modulus, Tg, cure shrinkage and substrate expansion. Use filler distribution and formulation design to reduce stress, cracking and delamination risk.</p><div class="tags"><span class="tag">CTE</span><span class="tag">Tg</span><span class="tag">Thermal cycling</span></div></article>
+        <article class="card"><div class="num">ENVIRONMENTAL DURABILITY</div><h3>Moisture & aging</h3><p>Evaluate moisture ingress and property retention under damp heat and accelerated aging. Track electrical and mechanical stability after exposure.</p><div class="tags"><span class="tag">85 °C / 85% RH</span><span class="tag">Aging</span><span class="tag">Moisture</span></div></article>
+        <article class="card"><div class="num">PROCESS ENGINEERING</div><h3>Void-free encapsulation</h3><p>Control mixing, filler wet-out, degassing, vacuum casting, pot life, gel time and cure profile to minimise voids, bubbles, settling, tackiness and incomplete cavity fill.</p><div class="tags"><span class="tag">Degassing</span><span class="tag">Rheology</span><span class="tag">2K dispensing</span></div></article>
+        <article class="card"><div class="num">INDUSTRIALISATION</div><h3>Lab-to-production transfer</h3><p>Connect formulation validation with pilot trials, process windows, batch traceability, change control, customer requirements and production quality documentation.</p><div class="tags"><span class="tag">Scale-up</span><span class="tag">PPAP</span><span class="tag">IATF 16949</span></div></article>
+      </div>
+      <div class="skillbox" style="margin-top:16px">
+        <h3>Verified results currently listed in my CV</h3>
+        <p><strong>Above 1.5 W/mK</strong> thermal conductivity in TIM formulation work · <strong>25%</strong> shorter curing cycle through formulation/process optimisation · <strong>30%</strong> fewer formulation iterations through structured experimental screening · <strong>1,500+</strong> ASTM / ISO / UL tests across development, qualification and QC.</p>
+        <p style="margin-top:10px;color:#f0787f">Additional system-level values — such as hot-spot temperature reduction, CTE, thermal-cycle survival, 85/85 results, void content and production yield — should be added only when supported by test reports or validated project records.</p>
+      </div>
+    </div></section>
+
+    <section class="section" id="capability"><div class="wrap reveal">
+      <div class="section-kicker">05 / Independent scientist capability framework</div>
+      <h2>From formulation to validated production.</h2>
+      <p class="lead">A four-year potting / encapsulation scientist should be able to own the complete technical loop with minimal supervision: formulate, process, test, troubleshoot, scale up and document. This is the capability benchmark I am building toward — not a claim that every item is already independently mastered.</p>
+      <div class="skill-groups">
+        <div class="skillbox"><h3>01 · Chemistry fundamentals</h3><p><strong>PU:</strong> NCO:OH index, MDI/TDI/aliphatic isocyanates, polyester vs polyether polyols, catalysts, moisture sensitivity and foam prevention.<br><strong>Silicone:</strong> addition-cure (Pt) vs condensation-cure, cure inhibition, PDMS chain length and crosslinker ratio.<br><strong>Epoxy:</strong> resin/hardener stoichiometry, cure kinetics and PU/silicone trade-offs in temperature resistance, adhesion, hydrolysis, flexibility and cost.</p></div>
+        <div class="skillbox"><h3>02 · Fillers & thermal performance</h3><p>Al₂O₃, BN, AlN, ZnO and ATH / Mg(OH)₂; particle-size distribution, packing, surface treatment and silanes; filler loading vs viscosity, sedimentation and mechanical properties; interfacial thermal resistance and non-linear conductivity gains.</p></div>
+        <div class="skillbox"><h3>03 · Processing & defect control</h3><p>Mixing, dispersion, degassing and vacuum casting; pot life, gel time and cure schedule; sedimentation control and 2K meter-mix dispensing. Troubleshoot voids, cracks, shrinkage, tackiness, delamination and incomplete filling.</p></div>
+        <div class="skillbox"><h3>04 · Testing & reliability</h3><p>Thermal conductivity / impedance (ASTM D5470; ASTM E1461 where applicable), hardness (ASTM D2240 / ISO 868), tensile (ASTM D412 / D638), electrical tests (ASTM D149 / IEC 60243, D257, D150), UL 94, DSC (ASTM D3418 / ISO 11357), density, viscosity, thermal cycling, damp heat and aging. Control sample preparation, repeatability and measurement uncertainty.</p></div>
+        <div class="skillbox"><h3>05 · IATF 16949 quality discipline</h3><p>PPAP, FMEA, Control Plans, MSA and SPC; incoming raw-material QC, batch traceability and change control; 8D, 5-Why and CAPA; regulatory awareness including RoHS, REACH and UL 746.</p></div>
+        <div class="skillbox"><h3>06 · Professional ownership</h3><p>Clear SOPs, test reports and TDS; customer complaints and technical queries; lab-to-pilot-to-production scale-up; cost-aware formulation decisions; safe handling of isocyanates and compliance with SDS requirements.</p></div>
+      </div>
+      <div class="skillbox" style="margin-top:16px">
+        <h3>Practical readiness test</h3>
+        <p>Given a customer specification — for example, <strong>3 W/mK, Shore 60A and UL 94 V-0</strong> — can I define a formulation strategy, select raw materials, create a validated test plan, troubleshoot process defects and prepare a PPAP-ready document set? That is the end-to-end ownership standard.</p>
+      </div>
+    </div></section>
+
+    <section class="section" id="education"><div class="wrap reveal">
+      <div class="section-kicker">06 / Education</div><h2>Scientific foundation.</h2>
+      <div class="education">
+        <div class="edu"><strong>M.Sc. Chemistry</strong><p>H.H. The Rajah's College, Pudukkottai<br>2024</p></div>
+        <div class="edu"><strong>B.Sc. Chemistry</strong><p>Government Arts College, Kumbakonam<br>2022</p></div>
+      </div>
+      <p class="lead" style="margin-top:20px">Six Sigma Green Belt — in progress</p>
+    </div></section>
+
+    <section class="section" id="contact"><div class="wrap reveal">
+      <div class="contact"><div class="section-kicker">07 / Next chapter</div><h2>Let's develop better materials.</h2>
+        <p>Open to relevant opportunities in polymer formulation, product development, thermal management materials, adhesives and advanced materials R&D.</p>
+        <div class="contact-links">
+          <a class="btn primary" href="mailto:vikymurugan14@gmail.com">Email me ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/Vikram-material-testing/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="assets/Vikram_Murugan_Resume.pdf" target="_blank" rel="noopener">Download resume ↓</a>
+        </div>
+        <p style="font-size:12px;margin-top:22px">Hyderabad, India · +91 63822 30961</p>
+      </div>
+    </div></section>
+  </main>
+  <footer><span>© <span id="year"></span> Vikram Murugan · The Formulation Series</span><span>Polymer R&D · Product Development · Materials Testing</span></footer>
+  <script>
+    const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
